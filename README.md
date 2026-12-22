@@ -11,7 +11,7 @@ It needs Windows 11, or Windows 10 with the free [WebView2 Runtime](https://deve
 
 ## Questions
 
-Select anything in the app and press **Ask**. Claude, an AI teacher by Anthropic, opens in a panel beside the lesson with a short question written in. This needs internet and a free Claude account. Nothing is sent until you press Enter there. An AI can make mistakes.
+Select anything in the app and press **Ask**. Claude, an AI teacher by Anthropic, opens in a panel beside the lesson with a short question written in. This needs internet and a free Claude account. When you press **Ask Claude**, your question and the passage it is about go to claude.ai, nothing else. An AI can make mistakes.
 
 ## Updates
 
