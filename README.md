@@ -9,6 +9,10 @@ An offline study app for Windows: university mathematics with live 3D models, na
 
 It needs Windows 11, or Windows 10 with the free [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) from Microsoft.
 
+## Questions
+
+Select anything in the app and press **Ask**. Claude, an AI teacher by Anthropic, opens in a panel beside the lesson with a short question written in. This needs internet and a free Claude account. Nothing is sent until you press Enter there. An AI can make mistakes.
+
 ## Updates
 
 When the app is open and there is internet, it looks here for a newer version, downloads it in the background and uses it the next time it starts. Updates are signed; anything else is refused. Your progress stays on your computer and is never sent anywhere.
